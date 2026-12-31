@@ -3,6 +3,8 @@ export type Tag =
   | 'JavaScript'
   | 'TypeScript'
   | 'React'
+  | 'React Native'
+  | 'Expo'
   | 'Flask'
   | 'Express'
   | 'PostgreSQL'
@@ -14,10 +16,16 @@ export type Tag =
   | 'CSS'
   | 'Jinja'
   | 'AWS Lightsail'
+  | 'AWS Lambda'
+  | 'AWS S3'
+  | 'AWS CloudFront'
+  | 'AWS CDK'
+  | 'OpenRouter'
   | 'pytest'
   | 'unittest'
   | 'Vitest'
   | 'Knex'
+  | 'Zod'
   | 'SQLAlchemy';
 
 export type Project = {
